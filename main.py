@@ -30,6 +30,7 @@ RECIPE = (
 
 
 # Revision: simmer never boil, vanilla notes protected.
+# Second pass: room-scent-only safety line kept at the end.
 def main():
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
